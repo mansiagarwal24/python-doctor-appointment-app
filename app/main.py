@@ -10,3 +10,4 @@ app.include_router(auth.router, prefix="/auth", tags=["Auth"])
 app.include_router(doctor.router, prefix="/doctor", tags=["Doctor"])
 app.include_router(availability.router, prefix="/availability", tags=["Availability"])
 app.include_router(appointment.router, prefix="/appointments", tags=["Appointments"])
+

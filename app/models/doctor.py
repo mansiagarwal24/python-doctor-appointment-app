@@ -13,3 +13,6 @@ class Doctor(Base):
 
     user = relationship("User")
 
+
+
+

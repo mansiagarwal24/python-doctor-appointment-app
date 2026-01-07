@@ -9,3 +9,5 @@ class Availability(Base):
     start_time = Column(DateTime)
     end_time = Column(DateTime)
     is_booked = Column(Boolean, default=False)
+
+
