@@ -8,3 +8,4 @@ class Appointment(Base):
     doctor_id = Column(Integer, ForeignKey("doctors.id"))
     patient_id = Column(Integer, ForeignKey("users.id"))
     appointment_time = Column(DateTime)
+

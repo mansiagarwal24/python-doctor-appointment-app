@@ -50,3 +50,4 @@ def list_doctors(db: Session = Depends(get_db)):
         .all()
     )
     return doctors
+

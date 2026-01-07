@@ -19,3 +19,4 @@ def create_availability(data: AvailabilityCreate, db: Session = Depends(get_db))
     db.add(slot)
     db.commit()
     return {"message": "Availability added"}
+

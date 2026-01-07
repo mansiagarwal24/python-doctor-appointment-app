@@ -36,13 +36,13 @@ def get_current_user(
     return user
 
 
-# def doctor_only(user=Depends(get_current_user)):
-#     if user.role != UserRole.DOCTOR:
-#         raise HTTPException(status_code=403, detail="Doctors only")
-#     return user
-#
-#
-# def patient_only(user=Depends(get_current_user)):
-#     if user.role != UserRole.PATIENT:
-#         raise HTTPException(status_code=403, detail="Patients only")
-#     return user
+def doctor_only(user=Depends(get_current_user)):
+    if user.role != UserRole.DOCTOR:
+        raise HTTPException(status_code=403, detail="Doctors only")
+    return user
+
+
+def patient_only(user=Depends(get_current_user)):
+    if user.role != UserRole.PATIENT:
+        raise HTTPException(status_code=403, detail="Patients only")
+    return user

@@ -65,7 +65,7 @@ def cancel_appointment(appointment_id: int, db: Session = Depends(get_db)):
 
 @router.get("/upcoming")
 def upcoming_appointments(
-    user_id: int,  # later extract from JWT
+    user_id: int,
     db: Session = Depends(get_db)
 ):
     return (

@@ -12,3 +12,4 @@ class Doctor(Base):
     experience = Column(Integer,  nullable=False)
 
     user = relationship("User")
+
